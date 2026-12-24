@@ -10,5 +10,5 @@ papyrus, cedar — with gram amounts, mixing and maceration steps, curing
 time, and a patch-test warning.
 
 Run `python3 main.py` (stdlib only); it writes `entry.txt`
-(972 characters, UTF-8) to `/output/`, `$MAKEFUN_OUTPUT_DIR`, `output/`,
+(980 characters, UTF-8) to `/output/`, `$MAKEFUN_OUTPUT_DIR`, `output/`,
 or `./`, whichever is writable first.
